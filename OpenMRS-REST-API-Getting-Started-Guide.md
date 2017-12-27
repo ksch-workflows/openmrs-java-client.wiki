@@ -1,5 +1,3 @@
-The docu
-
 -   The documentation for the usage of the OpenMRS REST API can be found on [this](https://wiki.openmrs.org/display/docs/REST+Web+Services+API+For+Clients) Confluence page.
 -   Also see [GSoC with OpenMRS - Improved REST API Documentation Demo - YouTube](https://www.youtube.com/watch?v=pXPswYgx1DY)
 
